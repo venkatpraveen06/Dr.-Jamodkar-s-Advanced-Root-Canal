@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Patient Testimonials & Reviews | Dr. Jamodkar's Clinic Wakad</title>
+  <meta name="description" content="Read reviews and star ratings left by patients treated at Dr. Jamodkar's clinic in Wakad. Write your own dental experience or check video testimonials.">
+  <meta name="keywords" content="patient reviews dentist Wakad, google rating dentist Pune, smile makeover review, painless dentist feedback">
+  <link rel="canonical" href="https://drjamodkardentalclinic.com/testimonials.html">
+  
+  <!-- Preload / Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, rgba(10, 42, 102, 0.9) 0%, rgba(9, 21, 46, 0.8) 100%), 
+                  url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=1200&auto=format&fit=crop') no-repeat center center/cover;
+      padding: 80px 0;
+      color: var(--white);
+      text-align: center;
+    }
+    .page-hero h1 {
+      color: var(--white);
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    .page-hero-nav {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .page-hero-nav a {
+      color: var(--primary);
+    }
+
+    /* Review stats styling */
+    .review-summary-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 40px;
+      margin-bottom: 60px;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      align-items: center;
+    }
+    .summary-left {
+      text-align: center;
+      border-right: 1px solid var(--border-color);
+      padding-right: 40px;
+    }
+    .summary-left h2 {
+      font-size: 4.5rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .summary-left .stars {
+      color: var(--gold);
+      font-size: 1.4rem;
+      margin: 15px 0;
+    }
+    .summary-left p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+    .summary-right {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 0.9rem;
+    }
+    .bar-label {
+      width: 60px;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+    .bar-bg {
+      flex-grow: 1;
+      height: 8px;
+      background: var(--bg-light);
+      border-radius: var(--radius-full);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--gold);
+      border-radius: var(--radius-full);
+    }
+    .bar-val {
+      width: 40px;
+      text-align: right;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* Videos Testimonial Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+    .video-card-item {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      cursor: pointer;
+    }
+    .video-thumbnail {
+      height: 200px;
+      position: relative;
+      background-color: var(--navy-light);
+    }
+    .video-thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .play-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 42, 102, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 2.5rem;
+      transition: var(--transition-normal);
+    }
+    .video-card-item:hover .play-overlay {
+      background: rgba(11, 132, 243, 0.5);
+      font-size: 2.8rem;
+    }
+    .video-card-info {
+      padding: 20px;
+    }
+    .video-card-info h4 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+      color: var(--navy);
+    }
+    .video-card-info p {
+      color: var(--text-light);
+      font-size: 0.85rem;
+    }
+
+    /* Star Picker inside review form */
+    .star-rating-picker {
+      display: flex;
+      gap: 10px;
+      font-size: 1.8rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .star-rating-picker i {
+      cursor: pointer;
+      transition: var(--transition-fast);
+    }
+    .star-rating-picker i.selected {
+      color: var(--gold);
+    }
+
+    @media (max-width: 768px) {
+      .review-summary-wrapper {
+        grid-template-columns: 1fr;
+      }
+      .summary-left {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP EMERGENCY BANNER & STICKY NAVBAR -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-info">
+        <span><i class="fas fa-phone-alt"></i> +91 9028990705</span>
+        <span><i class="fas fa-map-marker-alt"></i> Pink City Commercial, Wakad, Pune</span>
+        <span><i class="fas fa-clock"></i> Mon - Sat: 10:00 AM - 09:00 PM</span>
+      </div>
+      <div class="top-bar-socials">
+        <a href="https://www.instagram.com/bestdentistinwakad/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="navbar-wrapper">
+      <div class="container navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="treatments.html" class="nav-link">Treatments</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link active">Testimonials</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-menu-btn"><a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="tel:+919028990705" class="btn btn-secondary"><i class="fas fa-phone"></i> Emergency Call</a>
+          <a href="contact.html#book" class="btn btn-primary"><i class="fas fa-calendar-alt"></i> Book Appointment</a>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Patient Testimonials</h1>
+      <div class="page-hero-nav">
+        <a href="index.html">Home</a> &nbsp;/&nbsp; Testimonials
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS DASHBOARD -->
+  <section class="section">
+    <div class="container">
+      <div class="review-summary-wrapper" data-aos="fade-up">
+        <div class="summary-left">
+          <h2>4.9</h2>
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p>Based on <strong>528 Google Reviews</strong></p>
+        </div>
+        <div class="summary-right">
+          <!-- 5 star -->
+          <div class="bar-row">
+            <div class="bar-label">5 Star</div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 92%;"></div></div>
+            <div class="bar-val">92%</div>
+          </div>
+          <!-- 4 star -->
+          <div class="bar-row">
+            <div class="bar-label">4 Star</div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 6%;"></div></div>
+            <div class="bar-val">6%</div>
+          </div>
+          <!-- 3 star -->
+          <div class="bar-row">
+            <div class="bar-label">3 Star</div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 1%;"></div></div>
+            <div class="bar-val">1%</div>
+          </div>
+          <!-- 2 star -->
+          <div class="bar-row">
+            <div class="bar-label">2 Star</div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 0.5%;"></div></div>
+            <div class="bar-val">0.5%</div>
+          </div>
+          <!-- 1 star -->
+          <div class="bar-row">
+            <div class="bar-label">1 Star</div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 0.5%;"></div></div>
+            <div class="bar-val">0.5%</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIDEO TESTIMONIALS -->
+      <div class="section-title-wrapper" data-aos="fade-up">
+        <span class="section-subtitle">Video Stories</span>
+        <h2 class="section-title">Patient <span>Video Reviews</span></h2>
+        <p class="section-desc">Watch patients describe their clinical treatments and post-procedure recoveries.</p>
+      </div>
+
+      <div class="video-grid" data-aos="fade-up">
+        <!-- Video 1 -->
+        <div class="video-card-item">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop" alt="Video review scaling">
+            <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+          </div>
+          <div class="video-card-info">
+            <h4>Anjali Deshpande</h4>
+            <p>Single visit painless root canal feedback</p>
+          </div>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="video-card-item">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop" alt="Video review implants">
+            <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+          </div>
+          <div class="video-card-info">
+            <h4>Kunal Kamble</h4>
+            <p>Titanium dental implant surgery experience</p>
+          </div>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="video-card-item">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=600&auto=format&fit=crop" alt="Video review cosmetic veneers">
+            <div class="play-overlay"><i class="fas fa-play-circle"></i></div>
+          </div>
+          <div class="video-card-info">
+            <h4>Shweta Patil</h4>
+            <p>Digital smile designing & ceramic veneers review</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TEXT REVIEWS GRID -->
+      <div class="section-title-wrapper" data-aos="fade-up">
+        <span class="section-subtitle">Written Reviews</span>
+        <h2 class="section-title">Patient <span>Google Reviews</span></h2>
+      </div>
+
+      <div class="treatments-grid" style="margin-bottom: 80px;" data-aos="fade-up">
+        <!-- Review 1 -->
+        <div class="google-review-card">
+          <div class="review-header">
+            <div class="reviewer-profile">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=100&auto=format&fit=crop" class="reviewer-img" alt="Patient Review">
+              <div class="reviewer-name">
+                <h4>Vikas Kulkarni</h4>
+                <span>Wakad, Pune</span>
+              </div>
+            </div>
+            <div class="google-logo-icon"><i class="fab fa-google"></i></div>
+          </div>
+          <div class="review-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"Dr. Jamodkar is an exceptional endodontist. I was suffering from severe throbbing tooth pain for days. She diagnosed a split nerve and did a painless single-visit RCT. Absolute relief."</p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="google-review-card">
+          <div class="review-header">
+            <div class="reviewer-profile">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop" class="reviewer-img" alt="Patient Review">
+              <div class="reviewer-name">
+                <h4>Rahul Sawant</h4>
+                <span>Tathawade, Pune</span>
+              </div>
+            </div>
+            <div class="google-logo-icon"><i class="fab fa-google"></i></div>
+          </div>
+          <div class="review-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"Got my dental implants done here. Highly impressed by their hygiene protocol and digital x-ray transparency. Dr. Jamodkar checked my bone binding progress regularly. A+ service."</p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="google-review-card">
+          <div class="review-header">
+            <div class="reviewer-profile">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" class="reviewer-img" alt="Patient Review">
+              <div class="reviewer-name">
+                <h4>Priti Deshmukh</h4>
+                <span>Hinjawadi, Pune</span>
+              </div>
+            </div>
+            <div class="google-logo-icon"><i class="fab fa-google"></i></div>
+          </div>
+          <div class="review-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"The pediatric unit was wonderful. My 5-year old son got tooth scaling done and didn't cry once. The staff gave him tooth stickers and kept him smiling."</p>
+        </div>
+      </div>
+
+      <!-- WRITE A REVIEW FORM -->
+      <div class="booking-form-wrapper" style="max-width: 600px; margin: 0 auto;" data-aos="fade-up">
+        <h3 style="text-align: center; margin-bottom: 25px;"><i class="fas fa-pen-nib" style="color: var(--primary);"></i> Share Your Experience</h3>
+        <form id="writeReviewForm">
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label class="form-label">Select Star Rating</label>
+            <div class="star-rating-picker" id="starPicker">
+              <i class="fas fa-star selected" data-value="1"></i>
+              <i class="fas fa-star selected" data-value="2"></i>
+              <i class="fas fa-star selected" data-value="3"></i>
+              <i class="fas fa-star selected" data-value="4"></i>
+              <i class="fas fa-star selected" data-value="5"></i>
+            </div>
+          </div>
+          
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label class="form-label" for="reviewName">Your Name</label>
+            <input type="text" id="reviewName" class="form-control" placeholder="E.g. Ashish Patel" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label class="form-label" for="reviewLocation">Your Location</label>
+            <input type="text" id="reviewLocation" class="form-control" placeholder="E.g. Wakad, Pune" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 25px;">
+            <label class="form-label" for="reviewText">Your Review Details</label>
+            <textarea id="reviewText" class="form-control" placeholder="Describe the treatment and clinical experience..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fas fa-paper-plane"></i> Submit Review</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col-about">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+        <p class="footer-about-desc">Providing premium quality, sterilized, and pain-free dental healthcare solutions in Wakad, Pune. Led by BDS, MDS certified Endodontists.</p>
+        <div class="footer-rating">
+          <i class="fas fa-star"></i>
+          <span class="footer-rating-text"><strong>4.9 / 5.0</strong> based on 500+ Google Reviews</span>
+        </div>
+      </div>
+
+      <div class="footer-col-links">
+        <h4 class="footer-title">Quick Links</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Clinic</a>
+          <a href="treatments.html">Treatments</a>
+          <a href="gallery.html">Clinic Gallery</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="blog.html">Education Blog</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col-contact">
+        <h4 class="footer-title">Clinic Details</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Wakad Branch</h5>
+            <p>Shop No. 06, Pink City Commercial, SH-2, Wakad, Pune, 411057</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Phone Number</h5>
+            <p>+91 9028990705</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="footer-contact-text">
+            <h5>Email Support</h5>
+            <p>info@drjamodkardental.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col-newsletter">
+        <h4 class="footer-title">Weekly Tips</h4>
+        <p>Subscribe to our newsletter for useful dental hygiene guides and reminders.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Dr. Jamodkar's Dental Clinic. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="floating-actions">
+    <a href="https://api.whatsapp.com/send?phone=919028990705&text=Hello%20Dr.%20Jamodkar%20Clinic,%20I'd%20like%20to%20query%20about%20dental%20appointments." target="_blank" class="float-btn float-whatsapp" data-tooltip="WhatsApp Chat"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+919028990705" class="float-btn float-call" data-tooltip="Call Clinic"><i class="fas fa-phone-alt"></i></a>
+    <a href="contact.html#book" class="float-btn float-book" data-tooltip="Book Slot"><i class="far fa-calendar-alt"></i></a>
+    <button class="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'});" title="Go to Top"><i class="fas fa-chevron-up"></i></button>
+  </div>
+
+  <!-- Javascript Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Star picking script
+      const stars = document.querySelectorAll('#starPicker i');
+      let ratingScore = 5;
+
+      stars.forEach(star => {
+        star.addEventListener('click', () => {
+          ratingScore = parseInt(star.getAttribute('data-value'), 10);
+          stars.forEach(s => {
+            const val = parseInt(s.getAttribute('data-value'), 10);
+            if (val <= ratingScore) {
+              s.classList.add('selected');
+            } else {
+              s.classList.remove('selected');
+            }
+          });
+        });
+      });
+
+      // Submit Review Form
+      const reviewForm = document.getElementById('writeReviewForm');
+      if (reviewForm) {
+        reviewForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('reviewName').value;
+          alert(`Thank you ${name} for your ${ratingScore}-star review! Your feedback is highly valuable to Dr. Jamodkar's clinic.`);
+          reviewForm.reset();
+          stars.forEach(s => s.classList.add('selected')); // reset to 5 stars
+        });
+      }
+    });
+  </script>
+</body>
+</html>

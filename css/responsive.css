@@ -1,0 +1,206 @@
+/* ==========================================================================
+   MEDIA QUERIES (RESPONSIVENESS)
+   ========================================================================== */
+
+/* --- Large Desktop / Extra Large Screens (up to 1200px) --- */
+@media (max-width: 1200px) {
+  .section {
+    padding: 80px 0;
+  }
+  
+  .doctor-profile-card {
+    gap: 30px;
+    padding: 30px;
+  }
+  
+  .doctor-img-container {
+    height: 420px;
+  }
+}
+
+/* --- Tablets & Medium Screens (up to 992px) --- */
+@media (max-width: 992px) {
+  .top-bar-info {
+    gap: 15px;
+  }
+  
+  .top-bar-info span:last-child {
+    display: none; /* Hide working hours on smaller screens to save space */
+  }
+  
+  .nav-cta .btn {
+    display: none; /* Hide header booking button on tablet, keep in menu */
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+  
+  .footer-col-newsletter {
+    grid-column: span 3;
+    max-width: 500px;
+  }
+  
+  .doctor-profile-card {
+    grid-template-columns: 1fr;
+  }
+  
+  .doctor-img-container {
+    height: 380px;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-group-full {
+    grid-column: span 1;
+  }
+  
+  .lightbox-prev {
+    left: 10px;
+  }
+  
+  .lightbox-next {
+    right: 10px;
+  }
+  
+  .lightbox-close {
+    right: 10px;
+    top: -40px;
+  }
+}
+
+/* --- Small Tablets & Large Mobiles (up to 768px) --- */
+@media (max-width: 768px) {
+  .top-bar {
+    display: none; /* Hide top bar completely on mobile */
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 80px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 80px);
+    background: var(--white);
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 24px;
+    align-items: flex-start;
+    box-shadow: 0 10px 15px rgba(10, 42, 102, 0.05);
+    transition: var(--transition-slow);
+    z-index: 999;
+    overflow-y: auto;
+  }
+  
+  .nav-menu.active {
+    left: 0;
+  }
+  
+  .nav-link {
+    font-size: 1.1rem;
+    width: 100%;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .nav-link::after {
+    display: none;
+  }
+  
+  .nav-menu .btn {
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .footer-col-newsletter {
+    grid-column: span 1;
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .treatments-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .booking-form-wrapper {
+    padding: 25px;
+  }
+  
+  .before-after-container {
+    height: 300px;
+  }
+}
+
+/* --- Mobile Portrait (up to 480px) --- */
+@media (max-width: 480px) {
+  .section {
+    padding: 60px 0;
+  }
+  
+  .section-title {
+    font-size: 1.75rem;
+  }
+  
+  .btn {
+    padding: 12px 24px;
+    font-size: 0.9rem;
+  }
+  
+  .logo-text h1 {
+    font-size: 1.05rem;
+  }
+  
+  .gallery-filters {
+    gap: 8px;
+  }
+  
+  .filter-btn {
+    padding: 8px 16px;
+    font-size: 0.8rem;
+  }
+  
+  .stat-card {
+    padding: 20px;
+  }
+  
+  .stat-number {
+    font-size: 2.2rem;
+  }
+  
+  .floating-actions {
+    bottom: 20px;
+    right: 20px;
+    gap: 10px;
+  }
+  
+  .float-btn {
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
+  }
+  
+  .float-btn::before {
+    display: none; /* Hide tooltip overlays on small mobiles */
+  }
+}

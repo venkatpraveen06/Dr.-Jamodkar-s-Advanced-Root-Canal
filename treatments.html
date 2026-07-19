@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Dental Treatments & Procedures in Wakad, Pune | Dr. Jamodkar's Clinic</title>
+  <meta name="description" content="View our full list of 15+ dental treatments including Root Canal, Implants, Braces, Aligners, Smile Designing, Whitening, and Pediatric care at Dr. Jamodkar's Clinic, Wakad.">
+  <meta name="keywords" content="root canal wakad, dental crowns, teeth whitening, aligners pune, kids dentistry, scaling, tooth extraction, dentures">
+  <link rel="canonical" href="https://drjamodkardentalclinic.com/treatments.html">
+  
+  <!-- Preload / Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, rgba(10, 42, 102, 0.9) 0%, rgba(9, 21, 46, 0.8) 100%), 
+                  url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1200&auto=format&fit=crop') no-repeat center center/cover;
+      padding: 80px 0;
+      color: var(--white);
+      text-align: center;
+    }
+    .page-hero h1 {
+      color: var(--white);
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    .page-hero-nav {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .page-hero-nav a {
+      color: var(--primary);
+    }
+
+    /* Treatments Search and Header */
+    .search-container {
+      max-width: 500px;
+      margin: -30px auto 40px auto;
+      position: relative;
+      z-index: 100;
+    }
+    .search-box {
+      display: flex;
+      background: var(--white);
+      border-radius: var(--radius-full);
+      padding: 6px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-color);
+    }
+    .search-box input {
+      flex-grow: 1;
+      padding: 12px 24px;
+      font-size: 0.95rem;
+    }
+    .search-box button {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-normal);
+    }
+    .search-box button:hover {
+      background: var(--navy);
+    }
+
+    /* Expanded Details Wrapper inside Cards */
+    .treatment-details-expanded {
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid var(--border-color);
+      display: none;
+    }
+    .treatment-details-expanded.active {
+      display: block;
+    }
+    .details-sub-list {
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+    }
+    .details-sub-list strong {
+      color: var(--navy);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .details-sub-list span {
+      display: block;
+      color: var(--text-light);
+      position: relative;
+      padding-left: 15px;
+    }
+    .details-sub-list span::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+    }
+    .toggle-details-btn {
+      width: 100%;
+      text-align: center;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 10px 0;
+      margin-top: 15px;
+      border-top: 1px dashed var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: var(--transition-fast);
+    }
+    .toggle-details-btn:hover {
+      color: var(--navy);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP EMERGENCY BANNER & STICKY NAVBAR -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-info">
+        <span><i class="fas fa-phone-alt"></i> +91 9028990705</span>
+        <span><i class="fas fa-map-marker-alt"></i> Pink City Commercial, Wakad, Pune</span>
+        <span><i class="fas fa-clock"></i> Mon - Sat: 10:00 AM - 09:00 PM</span>
+      </div>
+      <div class="top-bar-socials">
+        <a href="https://www.instagram.com/bestdentistinwakad/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="navbar-wrapper">
+      <div class="container navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="treatments.html" class="nav-link active">Treatments</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-menu-btn"><a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="tel:+919028990705" class="btn btn-secondary"><i class="fas fa-phone"></i> Emergency Call</a>
+          <a href="contact.html#book" class="btn btn-primary"><i class="fas fa-calendar-alt"></i> Book Appointment</a>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Dental Services</h1>
+      <div class="page-hero-nav">
+        <a href="index.html">Home</a> &nbsp;/&nbsp; Treatments
+      </div>
+    </div>
+  </section>
+
+  <!-- SEARCH BAR -->
+  <div class="container">
+    <div class="search-container">
+      <div class="search-box">
+        <input type="text" id="treatmentSearchInput" placeholder="Search treatments (e.g. root canal, braces)...">
+        <button id="searchBtn"><i class="fas fa-search"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TREATMENTS MAIN LIST SECTION -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <!-- Filter tabs -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Treatments</button>
+        <button class="filter-btn" data-filter="rct-implant">RCT & Implants</button>
+        <button class="filter-btn" data-filter="ortho-braces">Braces & Cosmetic</button>
+        <button class="filter-btn" data-filter="general">General & Kids</button>
+      </div>
+
+      <div class="treatments-grid" id="treatmentsContainer">
+        <!-- 1. ROOT CANAL TREATMENT -->
+        <div class="treatment-card rct-implant" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Root Canal Treatment">
+            <span class="treatment-card-tag">Endodontics</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-teeth"></i></div>
+            <h4 class="treatment-card-title">Root Canal Treatment (RCT)</h4>
+            <p class="treatment-card-desc">Advanced micro-endodontic therapy to save severely decayed, fractured, or infected natural teeth painlessly.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Persistent toothache radiating to head/jaw</span>
+                <span>Sensitivity to hot & cold fluids</span>
+                <span>Swelling or tenderness near gums</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Prevents tooth extraction & bone loss</span>
+                <span>Relieves chronic pulp infection pain</span>
+                <span>Restores chewing capability</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Local anesthetic delivery</span>
+                <span>2. Access cavity preparation & pulp cleanup</span>
+                <span>3. Shaping, canal disinfection & gutta-percha sealing</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹3,500 - ₹8,500 (based on severity/laser usage)</span>
+                <span>Recovery: Mild soreness for 2-3 days</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 1 - 2 Visits</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. DENTAL IMPLANTS -->
+        <div class="treatment-card rct-implant" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Dental Implants">
+            <span class="treatment-card-tag">Prosthodontics</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-tooth"></i></div>
+            <h4 class="treatment-card-title">Dental Implants</h4>
+            <p class="treatment-card-desc">Titanium posts surgically placed in the jawbone acting as permanent anchors for crowns, bridges, or dentures.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Missing single or multiple teeth</span>
+                <span>Difficulty chewing or speaking</span>
+                <span>Shrinking jaw structure from tooth loss</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Acts and looks like natural teeth</span>
+                <span>Prevents neighboring teeth from shifting</span>
+                <span>Lifetime warranty with high-grade titanium</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Surgical fixture placement & osseointegration</span>
+                <span>2. Abutment connection</span>
+                <span>3. Custom aesthetic crown overlay</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹22,000 - ₹45,000 per implant</span>
+                <span>Recovery: 3 - 7 days initial, 3 months bone binding</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 2 - 3 Visits</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. WISDOM TOOTH REMOVAL -->
+        <div class="treatment-card rct-implant" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Wisdom Tooth Extraction">
+            <span class="treatment-card-tag">Oral Surgery</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-circle-minus"></i></div>
+            <h4 class="treatment-card-title">Wisdom Tooth Removal</h4>
+            <p class="treatment-card-desc">Surgical extraction of impacted or painful third molars threatening neighboring tooth roots and jawbones.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Pain in the back of the jaw</span>
+                <span>Food lodging causing gum infection (pericoronitis)</span>
+                <span>Crooked growth crowding other teeth</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Eliminates jaw pain and recurring swelling</span>
+                <span>Prevents cyst formation and bone damage</span>
+                <span>Protects orthodontic alignments</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Local anesthesia administration</span>
+                <span>2. Surgical gum incision and bone clearing</span>
+                <span>3. Tooth extraction and sterile suturing</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹3,000 - ₹8,000 (surgical complexity based)</span>
+                <span>Recovery: 3 - 5 days with soft food diet</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 45 - 60 Mins</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. SMILE DESIGNING -->
+        <div class="treatment-card ortho-braces" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Smile Designing">
+            <span class="treatment-card-tag">Cosmetic</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-smile"></i></div>
+            <h4 class="treatment-card-title">Smile Designing & Veneers</h4>
+            <p class="treatment-card-desc">Digital Smile Design planning to modify tooth shape, color, proportions, and gum lines using porcelain laminates.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Gaps between teeth (diastema)</span>
+                <span>Chipped, worn, or yellowed enamel</span>
+                <span>Uneven gum lines or smile lines</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Dramatic confidence boost</span>
+                <span>Natural light-reflecting porcelain properties</span>
+                <span>Stain-resistant long-term results</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Digital photographic scan planning</span>
+                <span>2. Minimal enamel preparation</span>
+                <span>3. Bonding of ultra-thin ceramic veneers</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹8,000 - ₹18,000 per tooth veneer</span>
+                <span>Recovery: Immediate return to routine</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 2 - 3 Visits</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. TEETH WHITENING -->
+        <div class="treatment-card ortho-braces" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1581579438747-1dc8d1e0ca96?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Teeth Whitening">
+            <span class="treatment-card-tag">Cosmetic</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-magic"></i></div>
+            <h4 class="treatment-card-title">Teeth Whitening</h4>
+            <p class="treatment-card-desc">Advanced clinic laser whitening systems to lighten tooth shade by 4-8 levels safely within an hour.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Dark stains from tea, coffee, smoking</span>
+                <span>Aging-induced enamel yellowing</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Instant brightening before events</span>
+                <span>Safe peroxide formulations protecting gums</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Protective barrier placement over gums</span>
+                <span>2. Professional bleaching gel application</span>
+                <span>3. Laser blue-light activation cycles</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹6,000 - ₹12,000 per session</span>
+                <span>Recovery: Mild sensitivity for 24 hours</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 45 Mins</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. DENTAL CROWNS -->
+        <div class="treatment-card rct-implant" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Dental Crowns">
+            <span class="treatment-card-tag">Restorative</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-crown"></i></div>
+            <h4 class="treatment-card-title">Dental Crowns & Bridges</h4>
+            <p class="treatment-card-desc">Zirconia or ceramic caps custom-crafted to cover weakened teeth or bridge gaps caused by tooth loss.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Fractured tooth structures</span>
+                <span>Post-root canal weakened teeth</span>
+                <span>Missing spacing requiring bridge work</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Restores chewing strength and load-bearing</span>
+                <span>Highly aesthetic metal-free Zirconia options</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Tooth preparation and reshaping</span>
+                <span>2. Digital or physical bite impressions</span>
+                <span>3. Permanent adhesive placement of custom crowns</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹4,000 - ₹15,000 per unit (Zirconia/Emax)</span>
+                <span>Recovery: Immediate return to normal use</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 2 Visits</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. BRACES & ALIGNERS -->
+        <div class="treatment-card ortho-braces" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Braces and Aligners">
+            <span class="treatment-card-tag">Orthodontics</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-align-center"></i></div>
+            <h4 class="treatment-card-title">Braces & Clear Aligners</h4>
+            <p class="treatment-card-desc">Correct misalignment and bite issues using metal/ceramic brackets or comfortable invisible clear aligners.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Crooked or crowded teeth</span>
+                <span>Gaps or open bites causing lisp</span>
+                <span>Underbites/Overbites chewing wear</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Improves teeth cleaning access</span>
+                <span>Aligners are invisible, removable & comfortable</span>
+                <span>Stops uneven tooth wearing patterns</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. 3D digital oral scanning</span>
+                <span>2. Custom bracket bonding or aligner tray shipping</span>
+                <span>3. Monthly review assessments</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹35,000 - ₹1,50,000 (Braces vs Clear Aligners)</span>
+                <span>Recovery: Temporary pressure sensations weekly</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 6 - 18 Months</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. KIDS DENTISTRY -->
+        <div class="treatment-card general" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1594824813573-246434de83fb?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Kids Dentistry">
+            <span class="treatment-card-tag">Pediatric</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-child"></i></div>
+            <h4 class="treatment-card-title">Kids Dentistry (Pedodontics)</h4>
+            <p class="treatment-card-desc">Child-friendly dental care including cavity treatments, fluoride applications, habit breakers, and sealing.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Toothaches in kids during meals</span>
+                <span>Brown decay lines on milk teeth</span>
+                <span>Thumb-sucking causing protruding teeth</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Protects permanent tooth eruption tracks</span>
+                <span>Keeps child comfortable with specialized pedodontists</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Non-threatening clinic introduction</span>
+                <span>2. Decayed structure cleaning & painless filling</span>
+                <span>3. Fluoride brush application</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹1,500 - ₹5,000 (fluoride to pediatric RCT)</span>
+                <span>Recovery: Immediate return to play</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 30 - 45 Mins</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. DENTAL FILLINGS -->
+        <div class="treatment-card general" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Dental Fillings">
+            <span class="treatment-card-tag">Restorative</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-file-medical"></i></div>
+            <h4 class="treatment-card-title">Composite Dental Fillings</h4>
+            <p class="treatment-card-desc">Tooth-colored resin restorations to fill cavity holes, repair chips, and restore masticatory stability.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Food lodgment between teeth</span>
+                <span>Dark spots or holes visible on enamel</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Mercury-free, tooth-colored resin aesthetics</span>
+                <span>Bonding preserves maximum healthy tooth tissue</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Soft decay material removal</span>
+                <span>2. Resin application & shade matching</span>
+                <span>3. UV blue-light curing & polishing</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹800 - ₹2,500 per filling</span>
+                <span>Recovery: Normal eating within an hour</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 30 Mins</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. DENTURES -->
+        <div class="treatment-card general" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Dentures">
+            <span class="treatment-card-tag">Prosthodontics</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-teeth-open"></i></div>
+            <h4 class="treatment-card-title">Complete & Partial Dentures</h4>
+            <p class="treatment-card-desc">Custom-removable appliances matching your gums to replace full or partial missing dental tracks in older patients.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Loss of most or all natural teeth</span>
+                <span>Sunken cheeks or facial collapse from tooth loss</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Restores speech and face support shape</span>
+                <span>Easy to clean and maintain</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>🩺 Procedure:</strong>
+                <span>1. Alginate impressions of toothless ridges</span>
+                <span>2. Trial wax setup fit checks</span>
+                <span>3. Acrylic denture polishing delivery</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range & Recovery:</strong>
+                <span>Est: ₹12,000 - ₹30,000 (complete arch)</span>
+                <span>Recovery: 2 weeks habit adjustments</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 3 - 4 Visits</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Remaining 5 Treatments loaded to support 15 services request -->
+        <!-- 11. SCALING & POLISHING -->
+        <div class="treatment-card general" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1581579438747-1dc8d1e0ca96?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Scaling and Polishing">
+            <span class="treatment-card-tag">Preventive</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-broom"></i></div>
+            <h4 class="treatment-card-title">Scaling & Polishing</h4>
+            <p class="treatment-card-desc">Ultrasonic scraping to clean hardened tartar (calculus) build-up causing bleeding gums and bad breath.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Bleeding gums during brushing</span>
+                <span>Bad breath (halitosis)</span>
+                <span>Yellow/brown hard scales near teeth bases</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Prevents pyorrhea gum bone loss</span>
+                <span>Brightens smile surfaces instantly</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range:</strong>
+                <span>Est: ₹1,200 - ₹2,500</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 30 Mins</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. TOOTH EXTRACTION -->
+        <div class="treatment-card general" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Tooth Extraction">
+            <span class="treatment-card-tag">Surgical</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-scissors"></i></div>
+            <h4 class="treatment-card-title">Tooth Extraction</h4>
+            <p class="treatment-card-desc">Safe, sterile removal of unrestorable or severely fractured teeth under local anesthesia.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Vertical root fracture splits</span>
+                <span>Severe infection eating away bone support</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Stops localized infections from spreading</span>
+                <span>Clears space for implants or dentures</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range:</strong>
+                <span>Est: ₹1,500 - ₹3,500 per tooth</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 30 Mins</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13. GUM TREATMENT -->
+        <div class="treatment-card general" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Gum Treatment">
+            <span class="treatment-card-tag">Periodontics</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-heartbeat"></i></div>
+            <h4 class="treatment-card-title">Gum Treatment (Periodontics)</h4>
+            <p class="treatment-card-desc">Deep cleaning root planing and surgical curettage to treat bleeding, receding gums, and loose teeth.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Loose or shaking teeth</span>
+                <span>Receding gums showing tooth roots</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Strengthens jaw bone lock on teeth</span>
+                <span>Stops painful gum pocket discharge</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range:</strong>
+                <span>Est: ₹5,000 - ₹15,000 (deep curettage arch based)</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 2 Visits</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14. COSMETIC DENTISTRY -->
+        <div class="treatment-card ortho-braces" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Cosmetic Dentistry">
+            <span class="treatment-card-tag">Cosmetic</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+            <h4 class="treatment-card-title">Cosmetic Dentistry</h4>
+            <p class="treatment-card-desc">Complete dental aesthetic alterations utilizing tooth jeweler studs, composite veneers, and gum line contouring.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Gummy smile showing too much pink tissue</span>
+                <span>Dark spot enamel discolorations</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range:</strong>
+                <span>Est: ₹3,000 - ₹12,000 (contouring based)</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> 1 Visit</span>
+              <a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15. EMERGENCY DENTAL CARE -->
+        <div class="treatment-card rct-implant" data-aos="fade-up">
+          <div class="treatment-card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=800&auto=format&fit=crop" class="treatment-card-img" alt="Emergency Dental Care">
+            <span class="treatment-card-tag">Emergency</span>
+          </div>
+          <div class="treatment-card-content">
+            <div class="treatment-card-icon"><i class="fas fa-kit-medical"></i></div>
+            <h4 class="treatment-card-title">Emergency Dental Care</h4>
+            <p class="treatment-card-desc">Same-day support for broken tooth structures, severe root canal infections, swelling, or sports jaw trauma.</p>
+            
+            <div class="treatment-details-expanded">
+              <div class="details-sub-list">
+                <strong>🚨 Symptoms:</strong>
+                <span>Knocked-out tooth from trauma</span>
+                <span>Unbearable pulp infection throbbing</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>✨ Benefits:</strong>
+                <span>Saves loose teeth if treated within golden hour</span>
+                <span>Immediate pain control management</span>
+              </div>
+              <div class="details-sub-list">
+                <strong>💰 Cost Range:</strong>
+                <span>Assessment: ₹500 + treatment cost</span>
+              </div>
+            </div>
+
+            <button class="toggle-details-btn"><span>View Full Details</span> <i class="fas fa-chevron-down"></i></button>
+            <div class="treatment-card-meta">
+              <span><i class="fas fa-clock"></i> Same Day</span>
+              <a href="tel:+919028990705" class="btn btn-gold btn-sm"><i class="fas fa-phone-alt"></i> Call Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col-about">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+        <p class="footer-about-desc">Providing premium quality, sterilized, and pain-free dental healthcare solutions in Wakad, Pune. Led by BDS, MDS certified Endodontists.</p>
+        <div class="footer-rating">
+          <i class="fas fa-star"></i>
+          <span class="footer-rating-text"><strong>4.9 / 5.0</strong> based on 500+ Google Reviews</span>
+        </div>
+      </div>
+
+      <div class="footer-col-links">
+        <h4 class="footer-title">Quick Links</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Clinic</a>
+          <a href="treatments.html">Treatments</a>
+          <a href="gallery.html">Clinic Gallery</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="blog.html">Education Blog</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col-contact">
+        <h4 class="footer-title">Clinic Details</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Wakad Branch</h5>
+            <p>Shop No. 06, Pink City Commercial, SH-2, Wakad, Pune, 411057</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Phone Number</h5>
+            <p>+91 9028990705</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="footer-contact-text">
+            <h5>Email Support</h5>
+            <p>info@drjamodkardental.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col-newsletter">
+        <h4 class="footer-title">Weekly Tips</h4>
+        <p>Subscribe to our newsletter for useful dental hygiene guides and reminders.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Dr. Jamodkar's Dental Clinic. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="floating-actions">
+    <a href="https://api.whatsapp.com/send?phone=919028990705&text=Hello%20Dr.%20Jamodkar%20Clinic,%20I'd%20like%20to%20query%20about%20dental%20appointments." target="_blank" class="float-btn float-whatsapp" data-tooltip="WhatsApp Chat"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+919028990705" class="float-btn float-call" data-tooltip="Call Clinic"><i class="fas fa-phone-alt"></i></a>
+    <a href="contact.html#book" class="float-btn float-book" data-tooltip="Book Slot"><i class="far fa-calendar-alt"></i></a>
+    <button class="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'});" title="Go to Top"><i class="fas fa-chevron-up"></i></button>
+  </div>
+
+  <!-- Javascript Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Details toggle microinteraction
+      const toggleBtns = document.querySelectorAll('.toggle-details-btn');
+      toggleBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const detailBlock = btn.previousElementSibling;
+          detailBlock.classList.toggle('active');
+          
+          if (detailBlock.classList.contains('active')) {
+            btn.innerHTML = '<span>Hide Details</span> <i class="fas fa-chevron-up"></i>';
+          } else {
+            btn.innerHTML = '<span>View Full Details</span> <i class="fas fa-chevron-down"></i>';
+          }
+        });
+      });
+
+      // 2. Search filtering
+      const searchInput = document.getElementById('treatmentSearchInput');
+      const searchBtn = document.getElementById('searchBtn');
+      const cards = document.querySelectorAll('.treatment-card');
+
+      const filterSearch = () => {
+        const query = searchInput.value.toLowerCase().trim();
+        cards.forEach(card => {
+          const title = card.querySelector('.treatment-card-title').textContent.toLowerCase();
+          const desc = card.querySelector('.treatment-card-desc').textContent.toLowerCase();
+          
+          if (title.includes(query) || desc.includes(query)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      };
+
+      if (searchInput) {
+        searchInput.addEventListener('input', filterSearch);
+      }
+      if (searchBtn) {
+        searchBtn.addEventListener('click', filterSearch);
+      }
+
+      // 3. Tab filtering logic
+      const tabs = document.querySelectorAll('.filter-btn');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+
+          const filter = tab.getAttribute('data-filter');
+          cards.forEach(card => {
+            if (filter === 'all' || card.classList.contains(filter)) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

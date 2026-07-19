@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Dental Tips & FAQs Blog | Dr. Jamodkar's Clinic Wakad</title>
+  <meta name="description" content="Read dental myths vs realities, root canal facts, brushing hygiene guidelines, and browse answers to frequently asked dental questions at Dr. Jamodkar's Clinic.">
+  <meta name="keywords" content="does root canal hurt, teeth scaling frequency, cost of rct Wakad, dental implant safety, dental myths, tooth sensitivity tips">
+  <link rel="canonical" href="https://drjamodkardentalclinic.com/blog.html">
+  
+  <!-- Preload / Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, rgba(10, 42, 102, 0.9) 0%, rgba(9, 21, 46, 0.8) 100%), 
+                  url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200&auto=format&fit=crop') no-repeat center center/cover;
+      padding: 80px 0;
+      color: var(--white);
+      text-align: center;
+    }
+    .page-hero h1 {
+      color: var(--white);
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    .page-hero-nav {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .page-hero-nav a {
+      color: var(--primary);
+    }
+
+    /* Myth section specific styles */
+    .myth-busters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .myth-card {
+      background: var(--white);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-normal);
+      display: flex;
+      flex-direction: column;
+    }
+    .myth-card.revealed {
+      border-color: rgba(37, 211, 102, 0.3);
+      box-shadow: 0 10px 20px rgba(37, 211, 102, 0.05);
+    }
+    .myth-header {
+      font-family: var(--font-heading);
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .myth-badge {
+      background: #FF4D4D;
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      text-transform: uppercase;
+    }
+    .myth-title {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 1.05rem;
+    }
+    .myth-text {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    .myth-reality {
+      border-top: 1px solid var(--border-color);
+      padding-top: 15px;
+      margin-top: auto;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .reality-badge {
+      background: #25D366;
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      text-transform: uppercase;
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+    .reality-text {
+      color: var(--text-dark);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .myth-toggle-btn {
+      align-self: flex-start;
+      margin-top: 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Score calculator quiz styles */
+    .quiz-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-lg);
+      padding: 40px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .quiz-question {
+      margin-bottom: 25px;
+      border-bottom: 1px dashed var(--border-color);
+      padding-bottom: 20px;
+    }
+    .quiz-question h4 {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      color: var(--navy);
+    }
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .quiz-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      color: var(--text-light);
+    }
+    .quiz-option {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+    }
+    .quiz-result-wrapper {
+      display: none;
+      margin-top: 30px;
+      padding: 20px;
+      background: var(--bg-light);
+      border-radius: var(--radius-md);
+      text-align: center;
+      border: 1px solid var(--border-color);
+    }
+    .quiz-feedback {
+      font-weight: 600;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP EMERGENCY BANNER & STICKY NAVBAR -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-info">
+        <span><i class="fas fa-phone-alt"></i> +91 9028990705</span>
+        <span><i class="fas fa-map-marker-alt"></i> Pink City Commercial, Wakad, Pune</span>
+        <span><i class="fas fa-clock"></i> Mon - Sat: 10:00 AM - 09:00 PM</span>
+      </div>
+      <div class="top-bar-socials">
+        <a href="https://www.instagram.com/bestdentistinwakad/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="navbar-wrapper">
+      <div class="container navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="treatments.html" class="nav-link">Treatments</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="nav-menu-btn"><a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="tel:+919028990705" class="btn btn-secondary"><i class="fas fa-phone"></i> Emergency Call</a>
+          <a href="contact.html#book" class="btn btn-primary"><i class="fas fa-calendar-alt"></i> Book Appointment</a>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Education Blog & FAQs</h1>
+      <div class="page-hero-nav">
+        <a href="index.html">Home</a> &nbsp;/&nbsp; Blog
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. BLOG ARTICLE CARDS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper" data-aos="fade-up">
+        <span class="section-subtitle">Dental Tips</span>
+        <h2 class="section-title">Dental <span>Hygiene Guides</span></h2>
+        <p class="section-desc">Browse educational articles structured by BDS, MDS specialists to guide your family's tooth hygiene.</p>
+      </div>
+
+      <div class="treatments-grid">
+        <!-- Blog 1: Brushing Guide -->
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=600&auto=format&fit=crop" alt="Proper brushing method">
+            <span class="blog-cat">Hygiene</span>
+          </div>
+          <div class="blog-content">
+            <div class="blog-date"><i class="far fa-calendar"></i> July 18, 2026</div>
+            <h4 class="blog-title">The Correct Brushing Technique: 2-Minute Rule</h4>
+            <p class="blog-excerpt">Scrubbing horizontal patterns wears away enamel roots. Learn the circular Bass method recommended by Endodontists.</p>
+            <a href="#" class="blog-readmore">Read Full Guide <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Blog 2: Wisdom Teeth -->
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=600&auto=format&fit=crop" alt="Wisdom teeth symptoms">
+            <span class="blog-cat">Oral Surgery</span>
+          </div>
+          <div class="blog-content">
+            <div class="blog-date"><i class="far fa-calendar"></i> June 25, 2026</div>
+            <h4 class="blog-title">Do You Really Need to Remove Wisdom Teeth?</h4>
+            <p class="blog-excerpt">Impacted wisdom molars grow sideways, placing pressure on neighboring teeth and forming painful jawbone cysts.</p>
+            <a href="#" class="blog-readmore">Read Full Guide <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Blog 3: Implants vs Bridges -->
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=600&auto=format&fit=crop" alt="Implant placement vs bridges">
+            <span class="blog-cat">Implants</span>
+          </div>
+          <div class="blog-content">
+            <div class="blog-date"><i class="far fa-calendar"></i> May 14, 2026</div>
+            <h4 class="blog-title">Implant vs Bridge: Which is Better for You?</h4>
+            <p class="blog-excerpt">Learn why dental implants are highly favored over dental bridges by modern digital dentist standard comparisons.</p>
+            <a href="#" class="blog-readmore">Read Full Guide <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. MYTHS VS REALITY -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-title-wrapper" data-aos="fade-up">
+        <span class="section-subtitle">Fact Check</span>
+        <h2 class="section-title">Dental <span>Myths & Reality</span></h2>
+        <p class="section-desc">We clarify common patient worries to help you feel confident about dental treatments.</p>
+      </div>
+
+      <div class="myth-busters-grid">
+        <!-- Myth 1 -->
+        <div class="myth-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="myth-header">
+            <span class="myth-badge">Myth</span>
+            <h4 class="myth-title">Root canal procedures are extremely painful.</h4>
+          </div>
+          <p class="myth-text">Many fear RCT because of older dentist narratives or assumptions of dental pulp surgery pain.</p>
+          <div class="myth-reality">
+            <span class="reality-badge">Reality</span>
+            <p class="reality-text">Modern rotary instruments and anesthetics make RCT as comfortable and painless as a standard filling. It actually relieves toothache pain.</p>
+          </div>
+          <button class="myth-toggle-btn"><span>Reveal Reality</span> <i class="fas fa-eye"></i></button>
+        </div>
+
+        <!-- Myth 2 -->
+        <div class="myth-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="myth-header">
+            <span class="myth-badge">Myth</span>
+            <h4 class="myth-title">If my teeth look white, they are healthy.</h4>
+          </div>
+          <p class="myth-text">Assuming absence of visible cavities or yellow scaling guarantees zero enamel decays.</p>
+          <div class="myth-reality">
+            <span class="reality-badge">Reality</span>
+            <p class="reality-text">Cavities frequently start hidden between teeth or under roots. Regular clinical x-ray checks are key to catching hidden decay.</p>
+          </div>
+          <button class="myth-toggle-btn"><span>Reveal Reality</span> <i class="fas fa-eye"></i></button>
+        </div>
+
+        <!-- Myth 3 -->
+        <div class="myth-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="myth-header">
+            <span class="myth-badge">Myth</span>
+            <h4 class="myth-title">Brushing harder cleans teeth better.</h4>
+          </div>
+          <p class="myth-text">Scrubbing aggressively with hard bristles hoping to scrape scaling plaque off surfaces.</p>
+          <div class="myth-reality">
+            <span class="reality-badge">Reality</span>
+            <p class="reality-text">Aggressive brushing causes gum recession and exposes sensitive dentin roots. Use soft bristles and gentle circles.</p>
+          </div>
+          <button class="myth-toggle-btn"><span>Reveal Reality</span> <i class="fas fa-eye"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. INTERACTIVE QUIZ: DENTAL HYGIENE CHECKUP -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper" data-aos="fade-up">
+        <span class="section-subtitle">Self Check</span>
+        <h2 class="section-title">Dental <span>Hygiene Checkup</span></h2>
+        <p class="section-desc">Take our 3-question hygiene checklist to calculate your current oral health score.</p>
+      </div>
+
+      <div class="quiz-card" data-aos="fade-up">
+        <div class="quiz-question">
+          <h4>1. How often do you brush your teeth?</h4>
+          <div class="quiz-options">
+            <label class="quiz-label"><input type="radio" name="q1" value="40" class="quiz-option" checked> Twice a day (Morning & Night)</label>
+            <label class="quiz-label"><input type="radio" name="q1" value="20" class="quiz-option"> Once a day (Morning only)</label>
+            <label class="quiz-label"><input type="radio" name="q1" value="0" class="quiz-option"> Occasionally / Skips days</label>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h4>2. Do your gums bleed when you brush or floss?</h4>
+          <div class="quiz-options">
+            <label class="quiz-label"><input type="radio" name="q2" value="30" class="quiz-option" checked> Never</label>
+            <label class="quiz-label"><input type="radio" name="q2" value="15" class="quiz-option"> Occasionally during flossing</label>
+            <label class="quiz-label"><input type="radio" name="q2" value="0" class="quiz-option"> Frequently / Every brush cycle</label>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <h4>3. How often do you visit a dentist for scaling/checkup?</h4>
+          <div class="quiz-options">
+            <label class="quiz-label"><input type="radio" name="q3" value="30" class="quiz-option" checked> Every 6 months</label>
+            <label class="quiz-label"><input type="radio" name="q3" value="15" class="quiz-option"> Only when I have a toothache</label>
+            <label class="quiz-label"><input type="radio" name="q3" value="0" class="quiz-option"> Haven't visited in years</label>
+          </div>
+        </div>
+
+        <div style="text-align: center;">
+          <button id="calculateScoreBtn" class="btn btn-primary"><i class="fas fa-calculator"></i> Calculate Health Score</button>
+        </div>
+
+        <div class="quiz-result-wrapper">
+          <h4 style="color: var(--navy); font-size: 1.3rem;">Your Dental Health Score</h4>
+          <div class="stat-number text-gradient" id="healthScoreResult" style="font-size: 3.5rem; margin-top: 10px;">0/100</div>
+          <p id="healthScoreMsg" class="quiz-feedback text-success">Good job!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FAQ ACCORDION -->
+  <section class="section section-bg">
+    <div class="container">
+      <div class="section-title-wrapper" data-aos="fade-up">
+        <span class="section-subtitle">FAQ</span>
+        <h2 class="section-title">Frequently <span>Asked Questions</span></h2>
+        <p class="section-desc">Answers to common questions about root canals, implants, smile makeovers, and pricing.</p>
+      </div>
+
+      <div class="accordion" data-aos="fade-up">
+        <!-- FAQ 1 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h4>Does Root Canal Treatment hurt?</h4>
+            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              No. We administer localized anesthetic blocks to numb the region completely before beginning. Most patients report feeling only light vibration pressures, similar to getting a cavity filling.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h4>How long does a root canal treatment take?</h4>
+            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              With our rotary endodontic equipment, single-visit root canals are completed in 45-60 minutes. Complex root canal infections may require an additional visit for medication placement.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h4>Are dental implants safe?</h4>
+            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              Yes, dental implants are exceptionally safe and have a success rate of over 95%. They use biocompatible titanium, which naturally integrates with the jawbone without causing adverse reactions.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h4>What is Smile Designing?</h4>
+            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              Smile Designing is a custom cosmetic dentistry plan that maps out modifications to tooth shapes, dimensions, and shades. We use digital imaging along with porcelain veneers or composite bindings to create a balanced, beautiful smile.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h4>How often should I visit Dr. Jamodkar's clinic?</h4>
+            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              We recommend routine checkups and scaling cleanings every 6 months to detect cavities early and maintain healthy gums.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h4>How much does RCT cost at the clinic?</h4>
+            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-content-inner">
+              A standard single-visit root canal costs between ₹3,500 and ₹6,500. Restoring the tooth with a crown varies from ₹4,000 for metal-free porcelain/ceramic to ₹15,000 for premium Zirconia.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col-about">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+        <p class="footer-about-desc">Providing premium quality, sterilized, and pain-free dental healthcare solutions in Wakad, Pune. Led by BDS, MDS certified Endodontists.</p>
+        <div class="footer-rating">
+          <i class="fas fa-star"></i>
+          <span class="footer-rating-text"><strong>4.9 / 5.0</strong> based on 500+ Google Reviews</span>
+        </div>
+      </div>
+
+      <div class="footer-col-links">
+        <h4 class="footer-title">Quick Links</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Clinic</a>
+          <a href="treatments.html">Treatments</a>
+          <a href="gallery.html">Clinic Gallery</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="blog.html">Education Blog</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col-contact">
+        <h4 class="footer-title">Clinic Details</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Wakad Branch</h5>
+            <p>Shop No. 06, Pink City Commercial, SH-2, Wakad, Pune, 411057</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Phone Number</h5>
+            <p>+91 9028990705</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="footer-contact-text">
+            <h5>Email Support</h5>
+            <p>info@drjamodkardental.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col-newsletter">
+        <h4 class="footer-title">Weekly Tips</h4>
+        <p>Subscribe to our newsletter for useful dental hygiene guides and reminders.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Dr. Jamodkar's Dental Clinic. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="floating-actions">
+    <a href="https://api.whatsapp.com/send?phone=919028990705&text=Hello%20Dr.%20Jamodkar%20Clinic,%20I'd%20like%20to%20query%20about%20dental%20appointments." target="_blank" class="float-btn float-whatsapp" data-tooltip="WhatsApp Chat"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+919028990705" class="float-btn float-call" data-tooltip="Call Clinic"><i class="fas fa-phone-alt"></i></a>
+    <a href="contact.html#book" class="float-btn float-book" data-tooltip="Book Slot"><i class="far fa-calendar-alt"></i></a>
+    <button class="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'});" title="Go to Top"><i class="fas fa-chevron-up"></i></button>
+  </div>
+
+  <!-- Javascript Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  
+  <script src="js/main.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>

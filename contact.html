@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Contact Us & Book Appointment | Dr. Jamodkar's Clinic Wakad</title>
+  <meta name="description" content="Contact Dr. Jamodkar's Advanced Root Canal clinic in Wakad, Pune. Book an appointment, view clinic timings, browse map directions, and check phone numbers.">
+  <meta name="keywords" content="dentist phone number Wakad, book dental appointment Pune, dentist working hours, Dr Jamodkar address, Sentosa Elite dental clinic">
+  <link rel="canonical" href="https://drjamodkardentalclinic.com/contact.html">
+  
+  <!-- Preload / Stylesheets -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <style>
+    .page-hero {
+      background: linear-gradient(135deg, rgba(10, 42, 102, 0.9) 0%, rgba(9, 21, 46, 0.8) 100%), 
+                  url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=1200&auto=format&fit=crop') no-repeat center center/cover;
+      padding: 80px 0;
+      color: var(--white);
+      text-align: center;
+    }
+    .page-hero h1 {
+      color: var(--white);
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    .page-hero-nav {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .page-hero-nav a {
+      color: var(--primary);
+    }
+
+    /* Dual location cards */
+    .locations-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+    .location-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition-normal);
+    }
+    .location-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+    .location-badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: rgba(37, 211, 102, 0.1);
+      color: #25D366;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+    }
+    .location-badge.soon {
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-dark);
+    }
+    .location-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      color: var(--navy);
+    }
+    .location-info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+    .location-info-row {
+      display: flex;
+      gap: 15px;
+    }
+    .location-info-row i {
+      color: var(--primary);
+      margin-top: 4px;
+    }
+    .location-info-row p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+
+    /* Map card */
+    .map-wrapper {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+      height: 450px;
+      margin-bottom: 60px;
+    }
+    .map-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    @media (max-width: 768px) {
+      .locations-grid {
+        grid-template-columns: 1fr;
+      }
+      .map-wrapper {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP EMERGENCY BANNER & STICKY NAVBAR -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-info">
+        <span><i class="fas fa-phone-alt"></i> +91 9028990705</span>
+        <span><i class="fas fa-map-marker-alt"></i> Pink City Commercial, Wakad, Pune</span>
+        <span><i class="fas fa-clock"></i> Mon - Sat: 10:00 AM - 09:00 PM</span>
+      </div>
+      <div class="top-bar-socials">
+        <a href="https://www.instagram.com/bestdentistinwakad/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="navbar-wrapper">
+      <div class="container navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="treatments.html" class="nav-link">Treatments</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+          <li class="nav-menu-btn"><a href="contact.html#book" class="btn btn-primary btn-sm"><i class="fas fa-calendar-check"></i> Book Now</a></li>
+        </ul>
+
+        <div class="nav-cta">
+          <a href="tel:+919028990705" class="btn btn-secondary"><i class="fas fa-phone"></i> Emergency Call</a>
+          <a href="contact.html#book" class="btn btn-primary"><i class="fas fa-calendar-alt"></i> Book Appointment</a>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Our Clinic</h1>
+      <div class="page-hero-nav">
+        <a href="index.html">Home</a> &nbsp;/&nbsp; Contact Us
+      </div>
+    </div>
+  </section>
+
+  <!-- CLINIC BRANCHES & MAPS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper" data-aos="fade-up">
+        <span class="section-subtitle">Find Us</span>
+        <h2 class="section-title">Our Clinic <span>Locations</span></h2>
+        <p class="section-desc">We operate standard facilities equipped with modular sterilizers and digital imaging systems in Wakad.</p>
+      </div>
+
+      <div class="locations-grid" data-aos="fade-up">
+        <!-- Wakad Branch -->
+        <div class="location-card">
+          <span class="location-badge">Active Clinic</span>
+          <h3>Wakad Branch</h3>
+          <div class="location-info-list">
+            <div class="location-info-row">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>Shop No: 06, Pink City Commercial, SH-2, beside Sweet Bengal, Vishnu Dev Nagar, Wakad, Pune, Maharashtra 411057</p>
+            </div>
+            <div class="location-info-row">
+              <i class="fas fa-phone-alt"></i>
+              <p>+91 9028990705</p>
+            </div>
+            <div class="location-info-row">
+              <i class="fas fa-clock"></i>
+              <p>Monday - Saturday: 10:00 AM - 09:00 PM<br>(Sundays on Emergency Call only)</p>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Pink+City+Commercial+Wakad+Pune" target="_blank" class="btn btn-secondary" style="width: 100%;"><i class="fas fa-directions"></i> Get Directions</a>
+        </div>
+
+        <!-- Sentosa Elite Branch (Coming Soon) -->
+        <div class="location-card">
+          <span class="location-badge soon">Coming Soon</span>
+          <h3>Sentosa Elite Phase-1 Branch</h3>
+          <div class="location-info-list">
+            <div class="location-info-row">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>Shop No: 206, First Floor, Sentosa Elite Phase-1, near highway connectivity, Wakad, Pune, Maharashtra 411057</p>
+            </div>
+            <div class="location-info-row">
+              <i class="fas fa-phone-alt"></i>
+              <p>+91 9028990705 (Central Line)</p>
+            </div>
+            <div class="location-info-row">
+              <i class="fas fa-info-circle"></i>
+              <p>Expansion setting focused on advanced digital implants surgery and orthodontics alignment consultation wards.</p>
+            </div>
+          </div>
+          <button class="btn btn-secondary" style="width: 100%; cursor: default;" disabled><i class="fas fa-hourglass-half"></i> Opening Soon</button>
+        </div>
+      </div>
+
+      <!-- Google Map embed -->
+      <div class="map-wrapper" data-aos="fade-up">
+        <!-- Generic Wakad Pink City Commercial location embed -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.5645391307044!2d73.7601633!3d18.5982845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b952f4007bbf%3A0xe5a363cbcfad04f0!2sPink%20City%20Commercial%20Wakad!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <!-- 2. APPOINTMENT BOOKING FORM -->
+      <div class="section-title-wrapper" id="book" data-aos="fade-up">
+        <span class="section-subtitle">Online Booking</span>
+        <h2 class="section-title">Schedule An <span>Appointment</span></h2>
+        <p class="section-desc">Submit your details. The system generates a formatted summary directing you to WhatsApp for instant confirmation.</p>
+      </div>
+
+      <div class="booking-form-wrapper" style="max-width: 800px; margin: 0 auto;" data-aos="fade-up">
+        <form id="clinicBookingForm">
+          <div class="form-grid">
+            <!-- Name -->
+            <div class="form-group">
+              <label class="form-label" for="bookingName">Full Name *</label>
+              <input type="text" id="bookingName" class="form-control" placeholder="E.g. Rajesh Kumar" required>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label class="form-label" for="bookingPhone">Phone Number *</label>
+              <input type="tel" id="bookingPhone" class="form-control" placeholder="10-digit mobile number" required>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label class="form-label" for="bookingEmail">Email Address</label>
+              <input type="email" id="bookingEmail" class="form-control" placeholder="For notifications">
+            </div>
+
+            <!-- Age & Gender -->
+            <div class="form-group" style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 10px;">
+              <div>
+                <label class="form-label" for="bookingAge">Age</label>
+                <input type="number" id="bookingAge" class="form-control" placeholder="Yrs" min="1" max="110">
+              </div>
+              <div>
+                <label class="form-label" for="bookingGender">Gender</label>
+                <select id="bookingGender" class="form-control">
+                  <option value="" disabled selected>Select</option>
+                  <option value="Male">Male</option>
+                  <option value="Female">Female</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Treatment selection (All 15) -->
+            <div class="form-group">
+              <label class="form-label" for="bookingTreatment">Required Treatment *</label>
+              <select id="bookingTreatment" class="form-control" required>
+                <option value="" disabled selected>Choose Treatment</option>
+                <option value="Root Canal Treatment">Root Canal Treatment</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Wisdom Tooth Removal">Wisdom Tooth Removal</option>
+                <option value="Smile Designing">Smile Designing</option>
+                <option value="Teeth Whitening">Teeth Whitening</option>
+                <option value="Dental Crowns & Bridges">Dental Crowns & Bridges</option>
+                <option value="Braces & Aligners">Braces & Aligners</option>
+                <option value="Kids Dentistry">Kids Dentistry</option>
+                <option value="Dental Fillings">Dental Fillings</option>
+                <option value="Dentures">Dentures</option>
+                <option value="Scaling & Polishing">Scaling & Polishing</option>
+                <option value="Tooth Extraction">Tooth Extraction</option>
+                <option value="Gum Treatment">Gum Treatment</option>
+                <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                <option value="Emergency Dental Care">Emergency Dental Care</option>
+              </select>
+            </div>
+
+            <!-- Preferred Date & Time -->
+            <div class="form-group" style="display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 10px;">
+              <div>
+                <label class="form-label" for="bookingDate">Preferred Date *</label>
+                <input type="date" id="bookingDate" class="form-control" required>
+              </div>
+              <div>
+                <label class="form-label" for="bookingTime">Preferred Time Slot *</label>
+                <select id="bookingTime" class="form-control" required>
+                  <option value="" disabled selected>Slot</option>
+                  <option value="10:00 AM - 12:00 PM">Morning (10-12)</option>
+                  <option value="12:00 PM - 02:00 PM">Noon (12-02)</option>
+                  <option value="05:00 PM - 07:00 PM">Evening (05-07)</option>
+                  <option value="07:00 PM - 09:00 PM">Night (07-09)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group form-group-full">
+              <label class="form-label" for="bookingMessage">Describe Your Dental Concerns / Notes</label>
+              <textarea id="bookingMessage" class="form-control" placeholder="Explain your pain, bleeding gums, chipped tooth details, or request direct doctor callbacks..."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fab fa-whatsapp"></i> Confirm & Book via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS POPUP MODAL -->
+  <div class="modal-overlay" id="bookingSuccessModal">
+    <div class="modal-box">
+      <div class="modal-icon"><i class="fas fa-check"></i></div>
+      <h3>Booking Details Compiled!</h3>
+      <p>Your details have been compiled and sent to WhatsApp. Please hit send in the WhatsApp tab to instantly register your slot with Dr. Jamodkar's clinic.</p>
+      <button class="btn btn-primary" id="closeModalBtn">Proceed</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col-about">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            <h2>Dr. Jamodkar's</h2>
+            <span>Root Canal & Multispeciality Clinic</span>
+          </div>
+        </a>
+        <p class="footer-about-desc">Providing premium quality, sterilized, and pain-free dental healthcare solutions in Wakad, Pune. Led by BDS, MDS certified Endodontists.</p>
+        <div class="footer-rating">
+          <i class="fas fa-star"></i>
+          <span class="footer-rating-text"><strong>4.9 / 5.0</strong> based on 500+ Google Reviews</span>
+        </div>
+      </div>
+
+      <div class="footer-col-links">
+        <h4 class="footer-title">Quick Links</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Clinic</a>
+          <a href="treatments.html">Treatments</a>
+          <a href="gallery.html">Clinic Gallery</a>
+          <a href="testimonials.html">Reviews</a>
+          <a href="blog.html">Education Blog</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col-contact">
+        <h4 class="footer-title">Clinic Details</h4>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Wakad Branch</h5>
+            <p>Shop No. 06, Pink City Commercial, SH-2, Wakad, Pune, 411057</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="footer-contact-text">
+            <h5>Phone Number</h5>
+            <p>+91 9028990705</p>
+          </div>
+        </div>
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope"></i></div>
+          <div class="footer-contact-text">
+            <h5>Email Support</h5>
+            <p>info@drjamodkardental.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col-newsletter">
+        <h4 class="footer-title">Weekly Tips</h4>
+        <p>Subscribe to our newsletter for useful dental hygiene guides and reminders.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Dr. Jamodkar's Dental Clinic. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="floating-actions">
+    <a href="https://api.whatsapp.com/send?phone=919028990705&text=Hello%20Dr.%20Jamodkar%20Clinic,%20I'd%20like%20to%20query%20about%20dental%20appointments." target="_blank" class="float-btn float-whatsapp" data-tooltip="WhatsApp Chat"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+919028990705" class="float-btn float-call" data-tooltip="Call Clinic"><i class="fas fa-phone-alt"></i></a>
+    <a href="contact.html#book" class="float-btn float-book" data-tooltip="Book Slot"><i class="far fa-calendar-alt"></i></a>
+    <button class="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'});" title="Go to Top"><i class="fas fa-chevron-up"></i></button>
+  </div>
+
+  <!-- Javascript Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/open-sans/2.3.4/open-sans.min.css"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
